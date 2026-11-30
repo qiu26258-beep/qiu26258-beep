@@ -1,0 +1,45 @@
+<svg width="428" height="154" viewBox="0 0 428 154" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Goldbach Lean 4">
+  <defs>
+    <linearGradient id="cbg-goldbach-dark" x1="0" y1="0" x2="428" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11161f"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </linearGradient>
+    <linearGradient id="ctop-goldbach-dark" x1="0" y1="0" x2="428" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="cclip-goldbach-dark">
+      <rect x="1" y="1" width="426" height="152" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif; }
+  </style>
+
+  <g clip-path="url(#cclip-goldbach-dark)">
+    <rect x="1" y="1" width="426" height="152" rx="12" fill="url(#cbg-goldbach-dark)"/>
+    <rect x="1" y="1" width="426" height="3" fill="url(#ctop-goldbach-dark)"/>
+
+    <!-- Repo indicator + title -->
+    <rect x="20" y="26" width="8" height="8" rx="2" fill="#34d399"/>
+    <text x="36" y="34.5" fill="#f0f6fc" font-size="16" font-weight="700" class="sans">Goldbach Lean 4</text>
+
+    <!-- Tag pill -->
+    <rect x="312" y="18" width="96" height="22" rx="11" fill="#162032" stroke="#283955"/>
+    <text x="360" y="32.5" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="600" class="mono">Formal Math</text>
+
+    <!-- Description -->
+    <text x="20" y="68" fill="#94a3b8" font-size="13" class="sans">Formalizing analytic number theory lemmas &amp; sieve</text>
+    <text x="20" y="89" fill="#94a3b8" font-size="13" class="sans">bounds in Lean 4 / Mathlib on goldbach-proofs.</text>
+
+    <!-- Divider & footer -->
+    <line x1="20" y1="113" x2="408" y2="113" stroke="#263042" stroke-width="1"/>
+    <circle cx="25" cy="132" r="4.5" fill="#34d399"/>
+    <text x="36" y="136" fill="#64748b" font-size="11.5" class="mono">Lean 4</text>
+    <text x="132" y="136" fill="#64748b" font-size="11.5" class="mono">Contributor</text>
+    <text x="408" y="136" text-anchor="end" fill="#38bdf8" font-size="11.5" class="mono">View Desk →</text>
+  </g>
+
+  <rect x="1" y="1" width="426" height="152" rx="12" stroke="#263042" stroke-width="1.2"/>
+</svg>
