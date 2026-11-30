@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="qiu26258-beep banner" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="captainQ banner" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -10,7 +10,7 @@
 
 ### `> about`
 
-- Studying & building at **HUST (华中科技大学)** — focused on **C++ systems tooling**, **Lean 4 formal mathematics**, and **AI-assisted workflows**.
+- Hi, I'm **captainQ** (`@qiu26258-beep`) — studying & building at **HUST (华中科技大学)**, focused on **C++ systems tooling**, **Lean 4 formal mathematics**, and **AI-assisted workflows**.
 - Building practical campus desktop tools ([`HustMCL`](https://github.com/qiu26258-beep/HustMCL)) and formalizing analytic number theory lemmas in **Lean 4 + Mathlib** ([`goldbach-proofs`](https://github.com/CGandGameEngineLearner/goldbach-proofs)).
 - Prefer minimal interfaces, reproducible builds, and zero-`sorry` proofs.
 
@@ -40,6 +40,20 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
     <img alt="Tech stack" src="./assets/stack-dark.svg" width="100%" />
   </picture>
+</div>
+
+---
+
+### `> contact`
+
+<div align="center">
+  <a href="mailto:qiu26258@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-light.svg" />
+      <img alt="Email qiu26258@gmail.com" src="./assets/contact-gmail-dark.svg" />
+    </picture>
+  </a>
 </div>
 
 <br />
